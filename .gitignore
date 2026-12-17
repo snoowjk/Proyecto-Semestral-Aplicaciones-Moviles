@@ -4,3 +4,7 @@ target/
 archivos/
 out/
 desktop.ini
+build/
+.gradle/
+.kotlin/
+local.properties
