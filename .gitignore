@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+archivos/
+out/
+desktop.ini
